@@ -428,14 +428,15 @@ body::-webkit-scrollbar-thumb:hover { background: hsl(0, 0%, 70%); }
   #HEADER
 \*-----------------------------------*/
 
-.header-top,
 .header-user-actions,
 .desktop-navigation-menu { display: none; }
 
 .header-main {
   padding: 20px 0;
-  border-bottom: 1px solid var(--cultured);
+  border-bottom: 3px solid #000;
 }
+
+
 
 .header-logo { margin-bottom: 20px; }
 
@@ -1766,18 +1767,19 @@ footer {
     display: block;
     padding: 10px 0;
     border-bottom: 1px solid var(--cultured);
+    background: #000;
   }
 
   .header-social-container,
   .header-top-actions { display: none; }
 
   .header-alert-news {
-    color: var(--sonic-silver);
+    color: #ff69b4;
     font-size: var(--fs-9);
     text-transform: uppercase;
   }
 
-  .header-alert-news b { font-weight: var(--weight-500); }
+  .header-alert-news b { font-weight: var(--weight-500); color: #ff69b4; }
 
   .header-main { padding: 25px 0; }
 

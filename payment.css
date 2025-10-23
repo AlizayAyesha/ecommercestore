@@ -1,0 +1,241 @@
+/* Payment Page Styles */
+
+.payment-page {
+  padding: 40px 0;
+  min-height: 70vh;
+}
+
+.payment-page h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--jet);
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.payment-section {
+  display: grid;
+  gap: 40px;
+}
+
+.payment-methods, .add-payment-method, .payment-settings {
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+}
+
+.payment-methods h3, .add-payment-method h3, .payment-settings h3 {
+  color: var(--jet);
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.payment-method-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: var(--cultured);
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.payment-method-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.payment-method-type ion-icon {
+  font-size: 2rem;
+  color: var(--jet);
+}
+
+.payment-method-type span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--jet);
+}
+
+.payment-method-card p {
+  color: var(--onyx);
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+.payment-method-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.payment-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: var(--jet);
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-control, .form-control-sm {
+  padding: 12px 15px;
+  border: 2px solid var(--cultured);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus, .form-control-sm:focus {
+  outline: none;
+  border-color: var(--jet);
+}
+
+.payment-form button {
+  background: var(--bittersweet);
+  color: var(--white);
+  border: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+
+.payment-form button:hover {
+  background: #d63c39;
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  background: var(--cultured);
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.setting-info {
+  flex: 1;
+}
+
+.setting-info h3 {
+  font-size: 1.1rem;
+  color: var(--jet);
+  margin-bottom: 5px;
+}
+
+.setting-info p {
+  color: var(--onyx);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.setting-item select {
+  background: var(--white);
+  border: 1px solid var(--cultured);
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: var(--jet);
+  font-size: 0.95rem;
+}
+
+.setting-item button {
+  background: var(--jet);
+  color: var(--white);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.setting-item button:hover {
+  background: #444;
+}
+
+.btn-outline, .btn {
+  background: transparent;
+  color: var(--jet);
+  border: 1px solid var(--jet);
+}
+
+.btn-outline:hover, .btn-outline:hover {
+  background: var(--jet);
+  color: var(--white);
+}
+
+.btn-sm, .btn-outline.btn-sm, .btn-danger.btn-sm {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+}
+
+.btn-danger {
+  background: var(--bittersweet);
+  border-color: var(--bittersweet);
+  color: var(--white);
+}
+
+.btn-danger:hover {
+  background: #d63c39;
+}
+
+.btn-primary {
+  background: var(--jet);
+  border-color: var(--jet);
+}
+
+.btn-primary:hover {
+  background: #444;
+}
+
+@media (max-width: 768px) {
+  .payment-method-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .payment-method-actions {
+    width: 100%;
+  }
+
+  .payment-method-actions .btn {
+    flex: 1;
+  }
+
+  .setting-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .setting-item select, .setting-item button {
+    width: 100%;
+  }
+}

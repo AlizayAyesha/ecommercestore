@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Methods</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo/favicon.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style-prefix.css">
+  <link rel="stylesheet" href="./payment.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- Modal and overlay -->
+  <div class="overlay" data-overlay></div>
+
+  <header>
+    <div class="header-main">
+      <div class="container">
+        <a href="index.html" class="header-logo">
+          <img src="https://pinkcastledesigns.com/cdn/shop/files/preview.jpg?v=1740931239" alt="Anon's logo" width="120" height="36">
+        </a>
+
+        <div class="header-user-actions">
+          <a href="dashboard.html" class="action-btn">
+            <ion-icon name="person-outline"></ion-icon>
+          </a>
+
+          <a href="wishlist.html" class="action-btn">
+            <ion-icon name="heart-outline"></ion-icon>
+            <span class="count">0</span>
+          </a>
+
+          <a href="cart.html" class="action-btn">
+            <ion-icon name="bag-handle-outline"></ion-icon>
+            <span class="count">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="payment-page">
+        <h1>Payment Methods</h1>
+
+        <div class="payment-section">
+
+          <div class="payment-methods">
+            <h3>Saved Payment Methods</h3>
+
+            <div class="payment-method-card">
+              <div class="payment-method-info">
+                <div class="payment-method-type">
+                  <ion-icon name="card-outline"></ion-icon>
+                  <span>Visa ****1234</span>
+                </div>
+                <p>Expires 12/26</p>
+              </div>
+              <div class="payment-method-actions">
+                <button class="btn btn-outline btn-sm">Edit</button>
+                <button class="btn btn-danger btn-sm">Remove</button>
+              </div>
+            </div>
+
+            <div class="payment-method-card">
+              <div class="payment-method-info">
+                <div class="payment-method-type">
+                  <ion-icon name="card-outline"></ion-icon>
+                  <span>Mastercard ****5678</span>
+                </div>
+                <p>Expires 08/27</p>
+              </div>
+              <div class="payment-method-actions">
+                <button class="btn btn-outline btn-sm">Edit</button>
+                <button class="btn btn-danger btn-sm">Remove</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="add-payment-method">
+            <h3>Add New Payment Method</h3>
+
+            <div class="payment-form">
+
+              <div class="form-group">
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber" class="form-control" placeholder="1234 5678 9012 3456">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="expiryDate">Expiry Date</label>
+                  <input type="text" id="expiryDate" class="form-control" placeholder="MM/YY">
+                </div>
+                <div class="form-group">
+                  <label for="cvv">CVV</label>
+                  <input type="text" id="cvv" class="form-control" placeholder="123">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cardholderName">Cardholder Name</label>
+                <input type="text" id="cardholderName" class="form-control" placeholder="John Doe">
+              </div>
+
+              <button class="btn btn-primary">Add Card</button>
+
+            </div>
+
+          </div>
+
+          <div class="payment-settings">
+            <h3>Payment Preferences</h3>
+
+            <div class="setting-item">
+              <div class="setting-info">
+                <h3>Default Payment Method</h3>
+                <p>Set your preferred payment method for quick checkout</p>
+              </div>
+              <select class="form-control form-control-sm">
+                <option>Visa ****1234</option>
+                <option>Mastercard ****5678</option>
+              </select>
+            </div>
+
+            <div class="setting-item">
+              <div class="setting-info">
+                <h3>Billing Address</h3>
+                <p>Update your billing address information</p>
+              </div>
+              <button class="btn btn-outline">Update</button>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-bottom">
+      <div class="container">
+        <img src="./assets/images/payment.png" alt="payment method" class="payment-img">
+        <p class="copyright">
+          Copyright &copy; <a href="#">Alizay Ayesha</a> all rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./assets/js/cart.js"></script>
+  <script src="./payment.js"></script>
+
+  <!-- Ionicon -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
