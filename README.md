@@ -1,4 +1,4 @@
-# - An eCommerce Website
+#eCommerce Website
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/ecommerce-website)
 ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/ecommerce-website?style=social)
